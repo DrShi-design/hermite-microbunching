@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the software version used and the accompanying paper when available."
+title: "Hermite moments for downstream microbunching prediction"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Shi
+    given-names: Wanli
+  - family-names: Zhao
+    given-names: Menghao
+keywords:
+  - Hermite moments
+  - phase mixing
+  - error estimation
+  - microbunching
+  - longitudinal space charge

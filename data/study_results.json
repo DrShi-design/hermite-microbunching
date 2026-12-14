@@ -1,0 +1,169 @@
+{
+  "geometry": {
+    "mu": 0.17366608285582186,
+    "variance": 0.10452956540454697,
+    "next_eigenvalue": 3.546828009890673e-05,
+    "omitted_mass": 2.0228421981904887e-07
+  },
+  "methods": {
+    "convergence": [
+      {
+        "method": "Volterra",
+        "resolution": 600,
+        "error": 1.4290142020811913e-06
+      },
+      {
+        "method": "Volterra",
+        "resolution": 1200,
+        "error": 3.572530204998259e-07
+      },
+      {
+        "method": "Volterra",
+        "resolution": 2400,
+        "error": 8.931321926475277e-08
+      },
+      {
+        "method": "Hermite",
+        "resolution": 32,
+        "error": 1.529332216421153e-14
+      },
+      {
+        "method": "Hermite",
+        "resolution": 64,
+        "error": 9.43689570931383e-16
+      },
+      {
+        "method": "Hermite",
+        "resolution": 96,
+        "error": 1.0824674490095276e-15
+      },
+      {
+        "method": "Hermite",
+        "resolution": 160,
+        "error": 2.1649348980190553e-15
+      },
+      {
+        "method": "Hermite",
+        "resolution": 256,
+        "error": 0.0
+      },
+      {
+        "method": "Radial finite volume",
+        "resolution": 120,
+        "error": 7.18406185927778e-05,
+        "mean_force": 0.1736767882428208
+      },
+      {
+        "method": "Radial finite volume",
+        "resolution": 240,
+        "error": 1.7959956628899043e-05,
+        "mean_force": 0.17366875924202216
+      },
+      {
+        "method": "Radial finite volume",
+        "resolution": 480,
+        "error": 4.489977139643386e-06,
+        "mean_force": 0.173666751954831
+      },
+      {
+        "method": "Radial finite volume",
+        "resolution": 960,
+        "error": 1.1224932835451895e-06,
+        "mean_force": 0.17366625013063747
+      },
+      {
+        "method": "Discrete velocity",
+        "resolution": 24,
+        "error": 1.3096368434162287e-10
+      },
+      {
+        "method": "Discrete velocity",
+        "resolution": 48,
+        "error": 2.922107000813412e-12
+      },
+      {
+        "method": "Discrete velocity",
+        "resolution": 96,
+        "error": 2.922939668081881e-12
+      },
+      {
+        "method": "Radial Bessel modes",
+        "resolution": 16,
+        "error": 3.3707095603574544e-07
+      },
+      {
+        "method": "Radial Bessel modes",
+        "resolution": 32,
+        "error": 1.0308300213424104e-08
+      },
+      {
+        "method": "Radial Bessel modes",
+        "resolution": 64,
+        "error": 3.078071131312754e-10
+      }
+    ],
+    "free_streaming_error": 5.551115123125783e-16,
+    "bound_violation": 0.0,
+    "moment_scan_max": 1.784762453195476,
+    "radial_scan_max": 0.6581551506058393
+  },
+  "cases": [
+    {
+      "q": 0.1,
+      "theta": 6.0,
+      "C": 0.7509470146176482,
+      "Cp": -0.17294730268367764,
+      "d_opt": -10.0,
+      "B_opt": 1.72534460992837,
+      "B_moment_at_opt": 1.5044508041077898,
+      "max_moment_error": 0.22089380582058027,
+      "max_radial_error": 2.1757064869645886,
+      "tailnorm": 2.2967560497314676,
+      "energy_error": 4.263256414560601e-14
+    },
+    {
+      "q": 0.25,
+      "theta": 6.0,
+      "C": 0.5239104897003908,
+      "Cp": -0.5007182141739758,
+      "d_opt": -9.55,
+      "B_opt": 1.4194419360944455,
+      "B_moment_at_opt": 0.30688465338952037,
+      "max_moment_error": 1.1656407340849864,
+      "max_radial_error": 0.6238420477056192,
+      "tailnorm": 4.699935054071091,
+      "energy_error": 1.7763568394002505e-14
+    },
+    {
+      "q": 0.5,
+      "theta": 6.0,
+      "C": -0.12144295117282437,
+      "Cp": -0.348427550504488,
+      "d_opt": -7.4375,
+      "B_opt": 1.433359228789435,
+      "B_moment_at_opt": 0.002453259055360471,
+      "max_moment_error": 1.4309059697340745,
+      "max_radial_error": 0.1315288071653007,
+      "tailnorm": 4.311122895409602,
+      "energy_error": 1.0658141036401503e-14
+    },
+    {
+      "q": 0.8,
+      "theta": 6.0,
+      "C": -0.02740811054563739,
+      "Cp": 0.06195122753762772,
+      "d_opt": -6.55,
+      "B_opt": 1.3651139504084073,
+      "B_moment_at_opt": -4.724273008662997e-07,
+      "max_moment_error": 1.3651144228357082,
+      "max_radial_error": 0.051822608238768164,
+      "tailnorm": 2.5529121847926746,
+      "energy_error": 1.3322676295501878e-15
+    }
+  ],
+  "elapsed_seconds": 16.834213495254517,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.4"
+  }
+}

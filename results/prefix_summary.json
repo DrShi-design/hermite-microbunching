@@ -1,0 +1,56 @@
+{
+  "cases": 437,
+  "tolerance": 0.0001,
+  "interval": [
+    -8.0,
+    4.0
+  ],
+  "probe_count": 241,
+  "check_count": 2401,
+  "histogram": [
+    274,
+    159,
+    4
+  ],
+  "max_direct_discrepancy": 3.3306690738754696e-15,
+  "max_excess": 2.950757856372971e-15,
+  "max_lower_excess": 2.8023644602775954e-15,
+  "refined_hist": [
+    430,
+    7
+  ],
+  "improved": 157,
+  "max_reduction": 2,
+  "max_refined_error": 9.976984103118869e-05,
+  "max_refined_upper": 9.98701022269275e-05,
+  "at_left": 218,
+  "at_ends": 226,
+  "max_error": 8.731062657263422e-05,
+  "max_upper": 9.953366654682951e-05,
+  "nearest_lower_threshold_gap": 1.4872530835887755e-07,
+  "ratio_quantiles_0_50_95_100": [
+    1.040018380686008,
+    1.42032903009929,
+    2.1154517074496795,
+    2.214610661598433
+  ],
+  "example": {
+    "q": 0.8,
+    "theta": 6.0,
+    "N": 64,
+    "M": 54,
+    "Mlo": 54,
+    "gap": 0,
+    "Mlo_left": 54,
+    "Mlo_ends": 54,
+    "upper": 7.79732561015044e-05,
+    "error": 6.313718366157683e-05,
+    "lower": 5.580353175735258e-05,
+    "min_lower_shorter": 0.00010586633273341231,
+    "refined_M": 54,
+    "refined_gap": 0,
+    "refined_upper": 7.035714070415055e-05,
+    "refined_error": 6.313718366157683e-05,
+    "sampled_bound_ratio": 1.2349815367034862
+  }
+}
